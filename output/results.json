@@ -1,0 +1,107 @@
+[
+  {
+    "application_id": "APP-LOCAL-00001",
+    "candidate_profile": {
+      "parsed_data": {
+        "name": "PRIYANSHU SHARMA",
+        "email": "2203051051074@paruluniversity.ac.in",
+        "phone": "+91-7043465832",
+        "skills": {
+          "technical": [
+            "aws",
+            "javascript",
+            "kubernetes",
+            "linux",
+            "mongodb",
+            "python"
+          ],
+          "soft": []
+        },
+        "experience_years": null,
+        "education": [],
+        "work_history": []
+      },
+      "parsing_confidence": 0.7
+    },
+    "ranking_result": {
+      "overall_score": 0.104,
+      "scoring_breakdown": {
+        "semantic_similarity": 0.0057,
+        "skill_match": 0.3333
+      },
+      "skill_gaps": [
+        "data pipelines",
+        "docker",
+        "machine learning",
+        "nlp"
+      ],
+      "rank_position": 1
+    },
+    "ai_summary": {
+      "executive_summary": "PRIYANSHU SHARMA appears to be a fit based on textual similarity and skills extraction.",
+      "key_qualifications": [
+        "Key skills: aws, javascript, kubernetes, linux, mongodb, python"
+      ],
+      "recommended_interview_topics": [
+        "Discuss recent projects using top skills",
+        "System design & problem solving"
+      ],
+      "potential_concerns": [
+        "Experience years not clearly stated"
+      ],
+      "overall_recommendation": "strong_candidate",
+      "confidence_score": 0.75
+    },
+    "interview_scheduling": {
+      "status": "slots_proposed",
+      "proposed_slots": [
+        {
+          "datetime": "2025-08-29T10:00:00+00:00",
+          "duration_minutes": 60,
+          "interviewers": [
+            "hiring_manager_1",
+            "tech_lead_2"
+          ],
+          "meeting_link": "https://meet.example.com/interview/auto"
+        },
+        {
+          "datetime": "2025-08-29T14:00:00+00:00",
+          "duration_minutes": 60,
+          "interviewers": [
+            "hiring_manager_1",
+            "tech_lead_2"
+          ],
+          "meeting_link": "https://meet.example.com/interview/auto"
+        },
+        {
+          "datetime": "2025-08-29T17:00:00+00:00",
+          "duration_minutes": 60,
+          "interviewers": [
+            "hiring_manager_1",
+            "tech_lead_2"
+          ],
+          "meeting_link": "https://meet.example.com/interview/auto"
+        }
+      ],
+      "calendar_invites_sent": false
+    },
+    "fairness_metrics": {
+      "bias_score": 0.02,
+      "anonymization_applied": true,
+      "protected_attributes_removed": [
+        "name",
+        "photo"
+      ]
+    },
+    "audit_trail": {
+      "processing_timestamp": null,
+      "model_version": "demo-v0.1",
+      "decision_log_id": null,
+      "compliance_checks": {
+        "gdpr_compliant": true,
+        "eeoc_compliant": true,
+        "data_retention_days": 365
+      }
+    }
+  }
+]
